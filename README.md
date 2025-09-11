@@ -4,6 +4,7 @@
 
 教程来源：https://www.bilibili.com/video/BV1mL411o77x?spm_id_from=333.788.videopod.sections&vd_source=efa4458e5a4242ec0c78bac4bbd2af54
 
+加了普通滑铲和瞬移滑铲及模式切换，处理了读档问题（按教程里的做读档有问题）
 
 ·Unity界面
 
